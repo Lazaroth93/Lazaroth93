@@ -59,6 +59,16 @@
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
+#### 🧰 Engineering Practices
+
+- Reproducible setup and clear architecture/API documentation
+- Automated tests and measurable evaluation for AI/ML features
+- Secrets kept out of source control; configuration documented with safe examples
+- Docker and CI/CD where appropriate
+- Demos and screenshots when available, with honest limitations and project attribution
+
+I use this checklist for new portfolio projects and to improve older repositories:
+[Project README template and checklist](PROJECT_README_TEMPLATE.md).
 
 ---
 
