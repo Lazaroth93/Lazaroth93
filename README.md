@@ -1,14 +1,4 @@
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<div align="center"><img width=100% src=https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&reversal=true /></div>
-
 <h3 align="center">Hi, I'm Andres Lázaro</h3>
-
-
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Software%20Engineer;AI%20Engineer;Always%20learning%20new%20things;Feel%20free%20to%20look%20around%20%F0%9F%91%80;Reach%20out%20if%20you%20need%20help!%20%F0%9F%92%AC&;ACfont=Fira%20Code&center=true&width=440&height=45"></a>
-</p>
-
 
 
 ---
@@ -54,36 +44,6 @@
 ![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
 
 
-## 📊 Profile Statistics
-
-### 💳 Github Profile Summary Card
-
-
- 
- <div align=center>
-  
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Lazaroth93&theme=github_dark)
-  
- </div>
-
-
-### 📊 Most Used Language
-<table>
-  <tr>
-    <td>
-      <a href="https://github.com/Lazaroth93">
-        <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Lazaroth93&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/Lazaroth93">
-        <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Lazaroth93&layout=compact&langs_count=8&theme=algolia"/>
-      </a>
-    </td>
-  </tr>
-</table>
-
-
 ---
 
 ### 🔗 &nbsp;Contact Me
@@ -93,17 +53,4 @@
 <a href="https://www.linkedin.com/in/andres-lazaro-/"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a></div>
 
 ---
-
-
-
-
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko" />
-</p>
-
-
-
 Credit: [Andres Lázaro](https://github.com/Lazaroth93)
